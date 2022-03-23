@@ -1,0 +1,3 @@
+Ideas:
+Platformer shooter
+FPS
