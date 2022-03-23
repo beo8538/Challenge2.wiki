@@ -12,7 +12,7 @@
 
 ### **5. get away driver running from the cops. Get to the location on the map to win, cops ram us. health bar at the bottom of the car.**
 
-Story type (intro) racing game, 16x16 sprite art. 2D
+Story type (intro) racing game, 16x16 sprite art. 2D (can use 3D physics)
 
 Top down view left and right movement, player has to avoid cars and cops. 
 
