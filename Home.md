@@ -3,8 +3,3 @@
 ## Brainstorming Notes
 
 ## GET AWAY: HEIST
-
-### Story
-
-
-### Sprites
