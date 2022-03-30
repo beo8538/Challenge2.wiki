@@ -14,7 +14,7 @@
 ## _**1. GAME OVERVIEW**_
 * Title: Get Away: Heist
 * Platform: PC Standalone
-* Genre: ===
+* Genre: Racing, Endless Runner
 * Rating: E
 * Target: Casual Gamers (aging from 6-12)
 
