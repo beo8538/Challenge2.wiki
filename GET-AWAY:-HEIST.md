@@ -36,7 +36,8 @@
 
 ***
 ## _**4. THE PREMISE**_
-* ===
+* You just got done with your team's latest heist and are now on the run from the cops on the scene, weave through them and other civilian vehicles. Gather power ups and make sure to keep an eye on your fuel.
+
 ### _**4.1 GAME SETTING**_
 * ===
 ### _**4.2 PLAYER'S ROLE**_
