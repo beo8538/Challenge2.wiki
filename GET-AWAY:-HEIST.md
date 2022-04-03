@@ -19,26 +19,27 @@
 * Target: Casual Gamers (aging from 6-12)
 
 ### _**1.1 HIGH CONCEPT**_
-* ===
+* GET AWAY: Heist is an endless runner and racing game that has the player take on the role as the heist team's get-away driver.
 > ===
 ***
 ## _**2. GAME FEATURES**_
 ### _**2.1 UNIQUE SELLING POINTS**_
-* ===
-* ===
+* Interesting cut-scenes
+* Wide selection of cars
 
 ***
 ## _**3. GAME OBJECTIVES**_
-* ===
+* The objective of the game is to stay away from the police and also not run into any civilian vehicles. If you run into vehicles, you crash and the police arrest you. Grab power-ups to stay in the race.
 
 ### _**3.1 SUB-OBJECTIVES**_
 * ===
 
 ***
 ## _**4. THE PREMISE**_
-* You just got done with your team's latest heist and are now on the run from the cops on the scene, weave through them and other civilian vehicles. Gather power ups and make sure to keep an eye on your fuel.
+* GET AWAY: Heist revolves around the team's get-away driver: you. You just got done with your team's latest heist and are now on the run from the cops on the scene. Weave through police and other civilian vehicles as you make your way away from the bank. Gather power ups and make sure to keep an eye on your fuel.
 
 ### _**4.1 GAME SETTING**_
-* ===
+* Game setting is located in a bustling city, with the player driving down a busy street.
+
 ### _**4.2 PLAYER'S ROLE**_
-* ===
+* Player will take the role of a get-away driver, making sure that their team can get away from the police for as long as possible. They need to make sure that they pick up nitro boosts and gas tanks to make sure that they put as much distance from the police, and also to have enough gas to keep on going.
