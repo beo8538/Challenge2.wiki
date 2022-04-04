@@ -4,8 +4,7 @@
 ##### [* HIGH CONCEPT](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#11-high-concept)
 ### [2. GAME FEATURES](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#2-game-features-1)
 ##### [* _UNIQUE SELLING POINTS_](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#21-unique-selling-points)
-### [3. Platform requirements](  )
-
+### [3. Platform requirements](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#3-platform-requirements-1)
 ### [4. GAME OBJECTIVES](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#3-game-objectives-1)
 ##### [* _SUB-OBJECTIVES_](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#31-sub-objectives)
 ### [5. PREMISE](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#4-the-premise)
