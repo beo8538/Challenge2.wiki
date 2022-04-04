@@ -26,3 +26,8 @@ Car goes at a base speed, to speed up the gas gets used faster, they have to pic
 losing screen = jail image
 
 no voice over, animation text and talking sprite with beeping noises.
+
+## Collecting Page (for puzzles)
+
+* page deals with the puzzles
+* page has the vehicles that player unlocks
