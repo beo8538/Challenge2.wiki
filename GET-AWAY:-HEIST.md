@@ -32,7 +32,8 @@
 * The objective of the game is to stay away from the police and also not run into any civilian vehicles. If you run into vehicles, you crash and the police arrest you. Grab power-ups to stay in the race.
 
 ### _**3.1 SUB-OBJECTIVES**_
-* ===
+* Collecting Points (By miles the car running and avoid to hit the car and other staff on the road) 
+* Collecting puzzles (collecting those puzzles, and make a big puzzle) 
 
 ***
 ## _**4. THE PREMISE**_
