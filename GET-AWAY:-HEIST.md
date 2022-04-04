@@ -40,7 +40,7 @@ PC and WebGL
 
 ### _**4.1 SUB-OBJECTIVES**_
 * Collecting Points (By miles the car running and avoid to hit the car and other staff on the road) 
-* Collecting puzzles (collecting those puzzles, and make a big puzzle) 
+* Collecting puzzles (collecting those puzzles, each vehicle is a piece of the puzzle, unlock them and make a big puzzle)
 
 ***
 ## _**5. THE PREMISE**_
