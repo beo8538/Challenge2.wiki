@@ -19,7 +19,7 @@
 * Target: Casual Gamers (aging from 6-12)
 
 ### _**1.1 HIGH CONCEPT**_
-* GET AWAY: Heist is an endless runner and racing game that has the player take on the role as the heist team's get-away driver.
+* GET AWAY:  Heist is an endless runner and racing game that has the player take on the role as the heist team's get-away driver. The player have to avoic hitting the income vehicle, collecting the points and puzzles while driving. 
 > Race through the streets in this pixel-based endless runner game! No one said bank heists were *that* easy.
 ***
 ## _**2. GAME FEATURES**_
