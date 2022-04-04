@@ -27,7 +27,17 @@ losing screen = jail image
 
 no voice over, animation text and talking sprite with beeping noises.
 
-## Collecting Page (for puzzles)
+## Start Screen
+* Start button
+* Exit button
+* Credits button
+* Copyright at bottom
+* Title: GET AWAY: Heist
+* Background
 
+## Collecting Page (for puzzles)
 * page deals with the puzzles
 * page has the vehicles that player unlocks
+
+## Credits (end scene)
+* dedicated to dev team
