@@ -26,6 +26,12 @@
 ### _**2.1 UNIQUE SELLING POINTS**_
 * Interesting cut-scenes
 * Wide selection of cars
+### _**2.2 OTHER KEY FEATURES***_
+* Pixel type game
+* Unlockable vehicles
+
+## _**3. PLATFORM REQUIREMENTS**_
+PC and WebGL
 
 ***
 ## _**3. GAME OBJECTIVES**_
