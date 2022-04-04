@@ -6,9 +6,9 @@
 ##### [* _UNIQUE SELLING POINTS_](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#21-unique-selling-points)
 ### [3. Platform requirements](  )
 
-### [3. GAME OBJECTIVES](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#3-game-objectives-1)
+### [4. GAME OBJECTIVES](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#3-game-objectives-1)
 ##### [* _SUB-OBJECTIVES_](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#31-sub-objectives)
-### [4. PREMISE](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#4-the-premise)
+### [5. PREMISE](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#4-the-premise)
 ##### [* _GAME SETTING_](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#41-game-setting)
 [* _PLAYER’S ROLE_](https://github.com/beo8538/Challenge2/wiki/GET-AWAY:-HEIST#42-players-role)
 
