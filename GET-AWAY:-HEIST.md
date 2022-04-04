@@ -20,7 +20,7 @@
 
 ### _**1.1 HIGH CONCEPT**_
 * GET AWAY: Heist is an endless runner and racing game that has the player take on the role as the heist team's get-away driver.
-> ===
+> Race through the streets in this pixel-based endless runner game! No one said bank heists were *that* easy.
 ***
 ## _**2. GAME FEATURES**_
 ### _**2.1 UNIQUE SELLING POINTS**_
