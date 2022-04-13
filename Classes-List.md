@@ -42,3 +42,5 @@ https://kenney.nl/assets/road-textures
 
 https://kenney.nl/assets/car-kit
 
+https://kenney.nl/assets/racing-pack
+
