@@ -1,46 +1,52 @@
+# Classes Betzaida worked on:
 
+**CivilianCarMovement** - Lead Developer: Betzaida, Other Dev: Cristian
 
-Player (Gas tank going down) - Yao
+Description: This class mainly focused on the movement of the civilian cars that the player faces. It made the civilian cars move toward the player on the -z axis. Cristian added the destroy function so to not have so many cars in game.
 
-Cops - Cristian
+**CarRotation** - Lead Developer: Betzaida
 
-Random cars - Betzaida
+Description: In the SelectionScreen (not included in build) this script has the cars rotating when the player chooses a car.
 
-Pickups (gas and special car parts) - Yao
+**Game manager** - Lead Developer: Akram, Other person: Betzaida
+We added it, but it's mainly just there.
 
-Road generation - Cristian
+**BoundsCheck** - Lead Developer: Betzaida
 
-Game manager (Score) - stolen
+Description: Mainly made sure that things where in camera view. Later we found out it was not needed. 
 
-Object pull - stolen
+**Spawner** - Lead Developer: Betzaida, Other Developer: Cristian
 
-Bounding box - stolen
+Description: Spawns the civilian cars.
 
-Audio Manager - Betzaida
+# Classes Cristian worked on:
 
-Pause menu (volume slider + Freeze game) – Cristian 
+**Spawn Manager** - Lead Developer: Cristian
 
-Car picking screen - Betzaida
+Description: When the car hit the invisible game object, it triggers the road manager script.
 
-Car stats - 
+**Enemy** - Lead Developer: Cristian, Other Dev: Yao
 
-Health and Damage system – Yao 
+Description: Had the police car follow the player. Police car was made purposely faster than the player to cause difficulty.
 
+**RoadGenerator** - Lead Developer: Cristian
 
+Description: Endless road generator that moves the road forward when the player passes an invisible trigger
 
-Two cars in total, 1 that the player starts with, and one the player unlocks that has higher speed and health. 
+# Classes Yao worked on:
 
-Random Cars will be grey base that we swap the colors for. 
+**Player (Gas tank going down)** - Lead Developer: Yao 
 
-Sounds… 
+Description: Was told to drop.
 
+**Pickups (gas and special car parts)** - Lead Developer: Yao
 
+Description: Was told to drop.
 
-https://kenney.nl/assets/retro-urban-kit
+**Health and Damage system** – Lead Developer: Yao
 
-https://kenney.nl/assets/road-textures
+Description: Health and Damage system for when the player hits the cop or civilian cars.
 
-https://kenney.nl/assets/car-kit
+**Basicmovement** - Lead Developer: Yao, Other - Cristian
 
-https://kenney.nl/assets/racing-pack
-
+Description: The movement for the player car.
