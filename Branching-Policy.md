@@ -1,0 +1,1 @@
+We did not have a policy in naming branches. We made to sure avoid working on the same branch and would make a new branch when combining each other’s.
