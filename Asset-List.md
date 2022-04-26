@@ -3,7 +3,7 @@
 | --- | --- | --- | --- | --- |
 | Road | kenney_roadtextures_2 | Kenney | Yes | 4/18/2022 | 
 | Cars | carkit_v1.4 | Kenney | Yes | 4/18/2022 |
-| Sound Affect | Audio | -- | Yes | 4/18/2022 |
+| Sound Affect | Audio | Prettysleepy | Yes | 4/18/2022 |
 
 ## UI Assets
 | Sprite | File Name | Location | Description | Completed | Date | 
@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | Car kits | carkit_v1.4 | https://www.kenney.nl/assets/car-kit |
 | Road Taxture | kenney_roadtextures_2 | https://kenney.nl/assets/retro-urban-kit | 
+| Sound Affect | Audio | https://pixabay.com/sound-effects/synthesizer-melody-audio-track-by-prettysleepy-art-10472/ |
 
 
 
